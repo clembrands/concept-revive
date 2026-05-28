@@ -1,0 +1,1732 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Revive Smiles — Implant Solutions | Full-Arch & Complex Implant Surgery, North York</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --teal-900: #0E2E2E;
+    --teal-800: #143C3C;
+    --teal-700: #1A4A4A;
+    --teal-600: #1F6E6E;
+    --teal-500: #1FA9A6;
+    --teal-400: #4FC2BF;
+    --teal-100: #DDEFEE;
+    --teal-50:  #EFF7F6;
+
+    --ink-900: #0E1716;
+    --ink-700: #2A3938;
+    --ink-500: #5E6E6D;
+    --ink-300: #B5BFBE;
+    --ink-200: #D9DEDD;
+    --ink-100: #ECEEED;
+
+    --bg: #F4F4F2;
+    --bg-soft: #FAFAF8;
+    --paper: #FFFFFF;
+
+    --red-soft: #B43A3A;
+    --red-faint: #F4E5E5;
+
+    --shadow-sm: 0 1px 2px rgba(14,46,46,0.06), 0 1px 1px rgba(14,46,46,0.04);
+    --shadow-md: 0 8px 24px -8px rgba(14,46,46,0.18), 0 2px 6px rgba(14,46,46,0.06);
+    --shadow-lg: 0 30px 60px -30px rgba(14,46,46,0.35), 0 10px 24px -12px rgba(14,46,46,0.18);
+
+    --container: 1320px;
+    --container-wide: 1480px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body {
+    font-family: "Manrope", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    color: var(--ink-900);
+    background: var(--paper);
+    font-size: 16.5px;
+    line-height: 1.55;
+    font-weight: 400;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  img { max-width: 100%; display: block; }
+  a { color: inherit; text-decoration: none; }
+  button { font-family: inherit; cursor: pointer; border: none; background: none; }
+
+  .mono {
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    font-size: 11.5px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  .container {
+    max-width: var(--container);
+    margin: 0 auto;
+    padding: 0 32px;
+  }
+  .container-wide {
+    max-width: var(--container-wide);
+    margin: 0 auto;
+    padding: 0 32px;
+  }
+
+  /* ============ TOP BAR ============ */
+  .topbar {
+    background: var(--teal-900);
+    color: rgba(255,255,255,0.7);
+    font-size: 12px;
+    letter-spacing: 0.02em;
+  }
+  .topbar-inner {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 10px 32px; max-width: var(--container-wide); margin: 0 auto;
+  }
+  .topbar a:hover { color: #fff; }
+  .topbar .pipe { opacity: 0.3; margin: 0 12px; }
+
+  /* ============ HEADER ============ */
+  header.site {
+    position: sticky; top: 0; z-index: 80;
+    background: rgba(255,255,255,0.96);
+    backdrop-filter: saturate(140%) blur(10px);
+    border-bottom: 1px solid var(--ink-100);
+  }
+  .nav {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 20px 32px;
+    max-width: var(--container-wide);
+    margin: 0 auto;
+    gap: 28px;
+  }
+  .logo {
+    display: inline-flex; align-items: center;
+    text-decoration: none;
+  }
+  .logo img {
+    height: 56px;
+    width: auto;
+    display: block;
+  }
+  .logo-mark-mini {
+    width: 38px; height: 38px;
+    border-radius: 50%;
+    background: var(--teal-500);
+    color: var(--teal-900);
+    display: grid; place-items: center;
+    font-weight: 800; font-size: 18px;
+    margin-right: 12px;
+  }
+
+  .primary-nav {
+    display: flex; align-items: center; gap: 2px;
+    flex: 1; justify-content: center;
+  }
+  .nav-item { position: relative; }
+  .nav-link {
+    padding: 10px 16px;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--ink-700);
+    border-radius: 0;
+    transition: color .15s ease;
+    display: inline-flex; align-items: center; gap: 6px;
+    position: relative;
+  }
+  .nav-link::after {
+    content: ""; position: absolute;
+    left: 16px; right: 16px; bottom: 4px;
+    height: 1.5px; background: var(--teal-700);
+    transform: scaleX(0); transform-origin: left;
+    transition: transform .2s ease;
+  }
+  .nav-link:hover { color: var(--teal-700); }
+  .nav-link:hover::after { transform: scaleX(1); }
+  .nav-link .caret {
+    width: 7px; height: 7px;
+    border-right: 1.5px solid currentColor;
+    border-bottom: 1.5px solid currentColor;
+    transform: rotate(45deg);
+    margin-top: -3px;
+    opacity: 0.55;
+  }
+  .dropdown {
+    position: absolute; top: calc(100% + 6px); left: -10px;
+    min-width: 280px;
+    background: #fff;
+    border: 1px solid var(--ink-100);
+    border-radius: 4px;
+    box-shadow: var(--shadow-md);
+    padding: 8px;
+    opacity: 0; pointer-events: none;
+    transform: translateY(-4px);
+    transition: opacity .14s ease, transform .14s ease;
+  }
+  .nav-item:hover .dropdown,
+  .nav-item:focus-within .dropdown {
+    opacity: 1; pointer-events: auto; transform: translateY(0);
+  }
+  .dropdown a {
+    display: block;
+    padding: 11px 14px;
+    border-radius: 2px;
+    font-size: 14px;
+    color: var(--ink-700);
+    font-weight: 500;
+  }
+  .dropdown a:hover { background: var(--teal-50); color: var(--teal-700); }
+  .dropdown a small {
+    display: block; color: var(--ink-500); font-size: 12px;
+    margin-top: 3px; font-weight: 400;
+  }
+
+  .nav-actions {
+    display: flex; align-items: center; gap: 18px;
+  }
+  .phone-pill {
+    display: inline-flex; align-items: center; gap: 8px;
+    color: var(--teal-800);
+    font-weight: 600;
+    font-size: 14px;
+  }
+  .phone-pill svg { width: 16px; height: 16px; }
+
+  .btn {
+    display: inline-flex; align-items: center; gap: 10px;
+    padding: 14px 22px;
+    border-radius: 2px;
+    font-weight: 600;
+    font-size: 14px;
+    letter-spacing: 0.01em;
+    transition: transform .15s ease, background .15s ease, color .15s ease, box-shadow .15s ease;
+    border: 1px solid transparent;
+    white-space: nowrap;
+  }
+  .btn-primary {
+    background: var(--teal-700);
+    color: #fff;
+  }
+  .btn-primary:hover { background: var(--teal-800); }
+  .btn-ghost {
+    background: transparent;
+    color: var(--teal-800);
+    border-color: var(--ink-200);
+  }
+  .btn-ghost:hover { border-color: var(--teal-700); color: var(--teal-700); }
+  .btn-light {
+    background: rgba(255,255,255,0.08);
+    color: #fff;
+    border-color: rgba(255,255,255,0.25);
+  }
+  .btn-light:hover { background: rgba(255,255,255,0.16); }
+  .btn-accent {
+    background: var(--teal-500);
+    color: var(--teal-900);
+  }
+  .btn-accent:hover { background: var(--teal-400); }
+  .btn .arrow { width: 14px; height: 14px; }
+
+  .mobile-toggle {
+    display: none;
+    width: 42px; height: 42px;
+    border: 1px solid var(--ink-200);
+    border-radius: 4px;
+    align-items: center; justify-content: center;
+  }
+  .mobile-toggle span {
+    display: block; width: 18px; height: 1.5px; background: var(--ink-900);
+    position: relative;
+  }
+  .mobile-toggle span::before, .mobile-toggle span::after {
+    content: ""; position: absolute; left: 0; width: 18px; height: 1.5px; background: var(--ink-900);
+  }
+  .mobile-toggle span::before { top: -6px; }
+  .mobile-toggle span::after { top: 6px; }
+
+  /* ============ TYPOGRAPHY ============ */
+  .display-1 {
+    font-weight: 700;
+    font-size: clamp(44px, 6vw, 84px);
+    line-height: 0.98;
+    letter-spacing: -0.035em;
+    color: var(--teal-800);
+    text-wrap: balance;
+  }
+  .display-2 {
+    font-weight: 700;
+    font-size: clamp(34px, 4.2vw, 56px);
+    line-height: 1.02;
+    letter-spacing: -0.03em;
+    color: var(--teal-800);
+    text-wrap: balance;
+  }
+  .display-3 {
+    font-weight: 700;
+    font-size: clamp(28px, 3vw, 40px);
+    line-height: 1.05;
+    letter-spacing: -0.025em;
+    color: var(--teal-800);
+  }
+  .lede {
+    font-size: 18px;
+    line-height: 1.55;
+    color: var(--ink-500);
+    font-weight: 400;
+    max-width: 60ch;
+  }
+  .light-on-dark .display-1,
+  .light-on-dark .display-2 { color: #fff; }
+  .light-on-dark .lede { color: rgba(255,255,255,0.7); }
+  .light-on-dark .mono { color: var(--teal-400); }
+  .display-1 .accent, .display-2 .accent, .display-3 .accent {
+    color: var(--teal-500);
+  }
+  .light-on-dark .display-1 .accent,
+  .light-on-dark .display-2 .accent { color: var(--teal-400); }
+
+  /* ============ SECTION CHROME ============ */
+  section.block { padding: 140px 0; }
+  .sec-head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 60px;
+    margin-bottom: 72px;
+    padding-bottom: 28px;
+    border-bottom: 1px solid var(--ink-200);
+  }
+  .sec-head.light-on-dark { border-bottom-color: rgba(255,255,255,0.15); }
+  .sec-head .left { max-width: 760px; }
+  .sec-head .mono { display: block; margin-bottom: 18px; color: var(--teal-600); }
+  .sec-head .right {
+    max-width: 360px;
+    color: var(--ink-500);
+    font-size: 15px;
+    line-height: 1.6;
+    flex-shrink: 0;
+  }
+  .sec-head.light-on-dark .right { color: rgba(255,255,255,0.6); }
+
+  /* ============ HERO ============ */
+  .hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    color: #fff;
+    background-color: var(--teal-900);
+    overflow: hidden;
+    isolation: isolate;
+  }
+  .hero::before {
+    content: "";
+    position: absolute; inset: 0;
+    background-image: url("assets/hero-operatory.png");
+    background-size: cover;
+    background-position: center;
+    filter: saturate(0.9);
+    z-index: -2;
+  }
+  .hero::after {
+    content: "";
+    position: absolute; inset: 0;
+    background:
+      linear-gradient(180deg, rgba(14,46,46,0.92) 0%, rgba(14,46,46,0.78) 45%, rgba(14,46,46,0.88) 100%),
+      linear-gradient(100deg, rgba(14,46,46,0.55) 0%, rgba(14,46,46,0.25) 55%, rgba(14,46,46,0.55) 100%);
+    z-index: -1;
+  }
+  .hero-copy {
+    text-align: left;
+    max-width: var(--container-wide);
+    width: 100%;
+    margin: 0 auto;
+    padding: 140px 32px 120px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .hero-eyebrow {
+    display: inline-flex; align-items: center; gap: 12px;
+    padding: 8px 16px;
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    color: rgba(255,255,255,0.85);
+    margin-bottom: 36px;
+    align-self: flex-start;
+    background: rgba(14,46,46,0.35);
+    backdrop-filter: blur(4px);
+  }
+  .hero-eyebrow .dot {
+    width: 6px; height: 6px; border-radius: 50%;
+    background: var(--teal-400);
+    box-shadow: 0 0 0 4px rgba(79,194,191,0.25);
+  }
+  .hero h1 {
+    font-weight: 700;
+    font-size: clamp(48px, 7vw, 104px);
+    line-height: 0.94;
+    letter-spacing: -0.04em;
+    color: #fff;
+    text-wrap: balance;
+    max-width: 18ch;
+  }
+  .hero h1 .stroke {
+    display: inline-block;
+    color: transparent;
+    -webkit-text-stroke: 1.5px rgba(255,255,255,0.85);
+    font-weight: 400;
+    font-style: italic;
+  }
+  .hero h1 .accent {
+    color: var(--teal-400);
+  }
+  .hero-sub {
+    margin: 36px 0 0;
+    max-width: 640px;
+    font-size: 19px;
+    line-height: 1.55;
+    color: rgba(255,255,255,0.78);
+  }
+  .hero-ctas {
+    display: inline-flex; gap: 10px;
+    margin-top: 44px;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-self: flex-start;
+  }
+
+  .hero .btn-ghost {
+    background: transparent;
+    color: #fff;
+    border-color: rgba(255,255,255,0.35);
+  }
+  .hero .btn-ghost:hover {
+    border-color: #fff;
+    color: #fff;
+    background: rgba(255,255,255,0.08);
+  }
+
+  /* Hero meta bar removed — proof points folded into the differentiators band below */
+
+  /* ============ DIFFERENTIATORS ============ */
+  .diff-band {
+    padding: 112px 0;
+    background: var(--bg);
+  }
+  .diff-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+    max-width: var(--container-wide);
+    margin: 0 auto;
+    padding: 0 32px;
+  }
+  .diff-item {
+    padding: 8px 32px 8px 32px;
+    border-right: 1px solid var(--ink-200);
+    background: transparent;
+    transition: background .2s ease;
+    display: flex;
+    flex-direction: column;
+  }
+  .diff-item:first-child { padding-left: 0; }
+  .diff-item:last-child { padding-right: 0; border-right: none; }
+  .diff-num {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 11px;
+    color: var(--teal-600);
+    letter-spacing: 0.12em;
+    margin-bottom: 28px;
+    text-transform: uppercase;
+  }
+  .diff-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--teal-800);
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+    margin-bottom: 14px;
+  }
+  .diff-body {
+    font-size: 14.5px;
+    color: var(--ink-500);
+    line-height: 1.55;
+  }
+  .diff-proof {
+    margin-top: auto;
+    padding-top: 24px;
+    border-top: 1px solid var(--ink-200);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 56px;
+  }
+  .diff-proof.empty { border-top-color: transparent; }
+  .diff-proof .pm {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 10.5px;
+    color: var(--teal-600);
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+  }
+  .diff-proof .pv {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--teal-800);
+    letter-spacing: -0.005em;
+  }
+  .diff-proof .star { color: #E0A82E; margin-right: 2px; }
+  .diff-proof .pv small {
+    display: block;
+    font-weight: 500;
+    color: var(--ink-500);
+    font-size: 12px;
+    letter-spacing: 0;
+    margin-top: 3px;
+  }
+  /* Push proof down so all four cards align even if one is empty */
+  .diff-item .diff-body { margin-bottom: 32px; }
+
+  /* ============ TREATMENTS (list-style) ============ */
+  .treatments { background: var(--paper); }
+  .treat-list {
+    border-top: 1px solid var(--ink-200);
+  }
+  .treat-row {
+    display: grid;
+    grid-template-columns: 80px 1.6fr 1fr 100px;
+    gap: 40px;
+    padding: 36px 0;
+    border-bottom: 1px solid var(--ink-200);
+    align-items: center;
+    cursor: pointer;
+    transition: background .2s ease, padding .2s ease;
+    position: relative;
+  }
+  .treat-row:hover {
+    background: linear-gradient(90deg, transparent 0%, var(--teal-50) 100%);
+  }
+  .treat-row .num {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 13px;
+    color: var(--teal-600);
+    letter-spacing: 0.08em;
+  }
+  .treat-row .name {
+    font-size: clamp(26px, 2.4vw, 36px);
+    font-weight: 700;
+    color: var(--teal-800);
+    letter-spacing: -0.022em;
+    line-height: 1.05;
+    transition: color .2s ease;
+  }
+  .treat-row:hover .name { color: var(--teal-700); }
+  .treat-row .body {
+    font-size: 15px;
+    color: var(--ink-500);
+    line-height: 1.55;
+  }
+  .treat-row .go {
+    display: inline-flex; align-items: center; justify-content: flex-end;
+    color: var(--teal-700);
+    font-weight: 600;
+    font-size: 14px;
+    gap: 8px;
+  }
+  .treat-row .go svg { transition: transform .25s ease; }
+  .treat-row:hover .go svg { transform: translateX(6px); }
+
+  /* ============ LAB ============ */
+  .lab {
+    background: var(--teal-900);
+    color: #fff;
+  }
+  .lab-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    align-items: stretch;
+    border: 1px solid rgba(255,255,255,0.08);
+  }
+  .lab-media {
+    position: relative;
+    aspect-ratio: 5/6;
+    overflow: hidden;
+    background: #0a1818;
+  }
+  .lab-media .photo {
+    position: absolute; inset: 0;
+    background-image: url("https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1400&q=85");
+    background-size: cover; background-position: center;
+    filter: saturate(0.85);
+  }
+  .lab-copy {
+    padding: 80px 64px;
+    display: flex; flex-direction: column; justify-content: center;
+    background: var(--teal-900);
+  }
+  .lab-copy h2 { margin-top: 18px; }
+  .lab-copy p.lede {
+    margin-top: 28px;
+    color: rgba(255,255,255,0.7);
+    font-size: 18px;
+    max-width: 460px;
+  }
+  .lab-list {
+    margin-top: 48px;
+    display: grid;
+    gap: 0;
+  }
+  .lab-row {
+    display: grid;
+    grid-template-columns: 56px 1fr;
+    gap: 24px;
+    padding: 22px 0;
+    border-top: 1px solid rgba(255,255,255,0.1);
+  }
+  .lab-row:last-child { border-bottom: 1px solid rgba(255,255,255,0.1); }
+  .lab-row .num {
+    font-family: "JetBrains Mono", monospace;
+    color: var(--teal-400);
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    padding-top: 4px;
+  }
+  .lab-row .t {
+    font-size: 19px;
+    font-weight: 600;
+    color: #fff;
+    letter-spacing: -0.015em;
+  }
+  .lab-row .d {
+    color: rgba(255,255,255,0.6);
+    font-size: 14.5px;
+    margin-top: 6px;
+  }
+
+  /* ============ TRUST ============ */
+  .trust { background: var(--bg); }
+  .trust-summary {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 40px;
+    padding: 40px 0;
+    border-top: 1px solid var(--ink-200);
+    border-bottom: 1px solid var(--ink-200);
+    margin-bottom: 56px;
+  }
+  .trust-summary .big {
+    display: flex; align-items: baseline; gap: 14px;
+  }
+  .trust-summary .big .num {
+    font-size: 72px;
+    font-weight: 700;
+    color: var(--teal-800);
+    letter-spacing: -0.04em;
+    line-height: 1;
+  }
+  .trust-summary .stars {
+    display: flex; gap: 2px; color: #E0A82E;
+  }
+  .trust-summary .stars svg { width: 18px; height: 18px; }
+  .trust-summary .label {
+    font-weight: 600; color: var(--ink-900); font-size: 14px;
+  }
+  .trust-summary .sub {
+    color: var(--ink-500); font-size: 13px; margin-top: 4px;
+  }
+  .trust-summary .info {
+    text-align: center;
+  }
+  .trust-summary .info .num {
+    font-size: 28px; font-weight: 700; color: var(--teal-800);
+    letter-spacing: -0.03em;
+  }
+  .trust-summary .info .lbl {
+    color: var(--ink-500); font-size: 12.5px;
+    text-transform: uppercase; letter-spacing: 0.14em; margin-top: 6px;
+  }
+  .trust-bottom {
+    display: grid;
+    grid-template-columns: 1fr 1.05fr;
+    gap: 56px;
+    align-items: stretch;
+  }
+  .review-grid {
+    display: grid; gap: 18px;
+  }
+  .review {
+    background: #fff;
+    border: 1px solid var(--ink-100);
+    padding: 28px 30px;
+    border-radius: 4px;
+  }
+  .review .stars {
+    display: flex; gap: 2px; color: #E0A82E;
+    margin-bottom: 18px;
+  }
+  .review .stars svg { width: 14px; height: 14px; }
+  .review p {
+    font-size: 15.5px; color: var(--ink-700); line-height: 1.55;
+    font-weight: 500;
+  }
+  .review .who {
+    margin-top: 18px;
+    padding-top: 14px;
+    border-top: 1px solid var(--ink-100);
+    display: flex; justify-content: space-between;
+    font-size: 13px; color: var(--ink-500);
+  }
+  .review .who strong { color: var(--ink-900); font-weight: 600; }
+
+  /* before/after */
+  .ba-wrap {
+    background: #fff;
+    border: 1px solid var(--ink-100);
+    border-radius: 4px;
+    overflow: hidden;
+    display: flex; flex-direction: column;
+  }
+  .ba-header {
+    padding: 22px 28px 18px;
+    display: flex; justify-content: space-between; align-items: end;
+    border-bottom: 1px solid var(--ink-100);
+  }
+  .ba-header .t {
+    font-size: 17px; font-weight: 700; color: var(--teal-800);
+    letter-spacing: -0.01em;
+  }
+  .ba-header .t small {
+    display: block; font-size: 13px; color: var(--ink-500);
+    font-weight: 500; margin-top: 4px;
+  }
+  .ba-header .s {
+    font-size: 11px;
+    color: var(--ink-500);
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    font-weight: 500;
+  }
+  .ba {
+    position: relative;
+    aspect-ratio: 4/3;
+    overflow: hidden;
+    background: #2A3938;
+    user-select: none;
+    flex: 1;
+  }
+  .ba .layer {
+    position: absolute; inset: 0;
+    background-size: cover; background-position: center;
+  }
+  .ba .after {
+    background-image: url("https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1100&q=80");
+    filter: saturate(0.9) brightness(1.02);
+  }
+  .ba .before {
+    background-image: url("https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=1100&q=80");
+    filter: saturate(0.8) contrast(0.95) brightness(0.9);
+    clip-path: inset(0 50% 0 0);
+  }
+  .ba-handle {
+    position: absolute; top: 0; bottom: 0;
+    left: 50%;
+    width: 2px;
+    background: #fff;
+    transform: translateX(-50%);
+    box-shadow: 0 0 0 1px rgba(0,0,0,0.1);
+    pointer-events: none;
+  }
+  .ba-handle .knob {
+    position: absolute; top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    width: 44px; height: 44px;
+    border-radius: 50%;
+    background: #fff;
+    border: 2px solid var(--teal-700);
+    display: grid; place-items: center;
+    box-shadow: var(--shadow-md);
+  }
+  .ba-handle .knob::before, .ba-handle .knob::after {
+    content: "";
+    width: 0; height: 0;
+    border-top: 5px solid transparent;
+    border-bottom: 5px solid transparent;
+    position: absolute;
+  }
+  .ba-handle .knob::before {
+    border-right: 6px solid var(--teal-700); left: 11px;
+  }
+  .ba-handle .knob::after {
+    border-left: 6px solid var(--teal-700); right: 11px;
+  }
+  .ba-tag {
+    position: absolute; top: 16px;
+    padding: 6px 12px;
+    background: rgba(14,46,46,0.72);
+    color: #fff;
+    font-size: 11px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    border-radius: 2px;
+    font-weight: 600;
+    backdrop-filter: blur(6px);
+  }
+  .ba-tag.b { left: 16px; }
+  .ba-tag.a { right: 16px; }
+
+  /* ============ TEAM ============ */
+  .team { background: var(--paper); }
+  .team-grid {
+    display: grid;
+    grid-template-columns: 1.05fr 1fr;
+    gap: 80px;
+    align-items: stretch;
+  }
+  .lead-card {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 4/5;
+    background: #0a1818;
+  }
+  .lead-card .photo {
+    position: absolute; inset: 0;
+    background-image: url("assets/dr-metwally.png");
+    background-size: cover;
+    background-position: center top;
+    filter: saturate(0.95);
+  }
+  .lead-card::after {
+    content: "";
+    position: absolute; inset: 0;
+    background: linear-gradient(180deg, transparent 50%, rgba(14,46,46,0.9) 100%);
+  }
+  .lead-card .meta {
+    position: absolute; left: 32px; bottom: 32px; right: 32px;
+    color: #fff; z-index: 2;
+  }
+  .lead-card .meta .role {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 11px; text-transform: uppercase;
+    letter-spacing: 0.16em;
+    color: var(--teal-400);
+    margin-bottom: 12px;
+  }
+  .lead-card .meta .name {
+    font-size: 38px;
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    line-height: 1;
+  }
+  .team-side h3 {
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--ink-700);
+    line-height: 1.45;
+    letter-spacing: -0.015em;
+    max-width: 520px;
+  }
+  .team-chips {
+    margin-top: 48px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  .chip {
+    border: 1px solid var(--ink-200);
+    padding: 20px;
+    border-radius: 4px;
+    display: flex; flex-direction: column;
+    transition: border-color .2s ease, background .2s ease;
+  }
+  .chip:hover { border-color: var(--teal-500); background: var(--teal-50); }
+  .chip .av {
+    width: 36px; height: 36px;
+    border-radius: 50%;
+    background: var(--teal-700);
+    color: #fff;
+    display: grid; place-items: center;
+    font-weight: 700; font-size: 14px;
+    margin-bottom: 18px;
+  }
+  .chip .nm {
+    font-size: 16px; font-weight: 700; color: var(--teal-800);
+    letter-spacing: -0.012em;
+  }
+  .chip .rl {
+    font-size: 13px; color: var(--ink-500);
+    margin-top: 4px;
+  }
+  .chip .cred {
+    margin-top: 14px;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 10.5px;
+    color: var(--teal-600);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  /* ============ COMPARISON ============ */
+  .compare { background: var(--bg); }
+  .compare-table {
+    background: transparent;
+    overflow: hidden;
+  }
+  .ct-row {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    align-items: stretch;
+    border-top: 1px solid var(--ink-200);
+  }
+  .ct-row:last-child { border-bottom: 1px solid var(--ink-200); }
+  .ct-cell {
+    padding: 26px 28px;
+    font-size: 15.5px;
+    color: var(--ink-700);
+    display: flex; align-items: center;
+  }
+  .ct-cell:first-child {
+    color: var(--ink-900);
+    font-weight: 700;
+    font-size: 16px;
+    letter-spacing: -0.005em;
+  }
+  .ct-head {
+    border-top: none;
+  }
+  .ct-head .ct-cell {
+    padding: 16px 28px 24px;
+    align-items: flex-end;
+    background: transparent;
+  }
+  .ct-head h3 {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+  .ct-head .ct-cell.revive h3 { color: var(--teal-700); }
+  .ct-head .ct-cell.trad h3 { color: var(--ink-500); }
+  .ct-head small {
+    display: block;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--ink-500);
+    margin-bottom: 8px;
+    font-weight: 500;
+  }
+  .ct-cell.revive-col {
+    color: var(--teal-800);
+    font-weight: 600;
+  }
+  .ct-cell.trad-col {
+    color: var(--red-soft);
+  }
+  .ct-cell .ic {
+    width: 18px; height: 18px;
+    border-radius: 50%;
+    margin-right: 14px;
+    flex-shrink: 0;
+    display: grid; place-items: center;
+    background: var(--teal-700); color: #fff;
+    font-size: 11px; font-weight: 700;
+  }
+  .ct-cell.trad-col .ic { background: var(--red-soft); }
+
+  /* ============ COST ============ */
+  .cost { background: var(--paper); }
+  .cost-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+  }
+  .cost-grid .left p.lede { margin-top: 28px; }
+  .cost-actions {
+    margin-top: 40px;
+    display: flex; gap: 10px; flex-wrap: wrap;
+  }
+  .cost-table {
+    border-top: 1px solid var(--ink-200);
+  }
+  .cost-table .row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding: 24px 0;
+    border-bottom: 1px solid var(--ink-200);
+    gap: 24px;
+  }
+  .cost-table .l {
+    color: var(--ink-700);
+    font-size: 15px;
+    font-weight: 500;
+  }
+  .cost-table .l small {
+    display: block;
+    color: var(--ink-500);
+    font-size: 12.5px;
+    font-weight: 400;
+    margin-top: 4px;
+  }
+  .cost-table .r {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--teal-800);
+    letter-spacing: -0.02em;
+  }
+
+  /* ============ FINAL CTA ============ */
+  .final {
+    background: var(--teal-900);
+    color: #fff;
+    padding: 160px 0 120px;
+    position: relative;
+    overflow: hidden;
+  }
+  .final::before {
+    content: "";
+    position: absolute; inset: 0;
+    background-image: url("https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=2000&q=70");
+    background-size: cover; background-position: center;
+    opacity: 0.12;
+    filter: saturate(0.6);
+  }
+  .final::after {
+    content: "";
+    position: absolute; inset: 0;
+    background: radial-gradient(60% 60% at 50% 60%, rgba(14,46,46,0) 0%, rgba(14,46,46,0.9) 70%);
+  }
+  .final-inner {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 0 32px;
+  }
+  .final h2 {
+    font-weight: 700;
+    font-size: clamp(44px, 6vw, 80px);
+    line-height: 0.98;
+    letter-spacing: -0.04em;
+    color: #fff;
+    text-wrap: balance;
+  }
+  .final h2 .accent { color: var(--teal-400); }
+  .final p {
+    margin: 30px auto 0;
+    max-width: 640px;
+    color: rgba(255,255,255,0.72);
+    font-size: 18px;
+    line-height: 1.55;
+  }
+  .final .hero-ctas { margin-top: 44px; justify-content: center; }
+  .final-contact {
+    margin-top: 64px;
+    padding-top: 40px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    display: flex; justify-content: center; gap: 64px;
+    flex-wrap: wrap;
+    font-size: 14px;
+    color: rgba(255,255,255,0.6);
+  }
+  .final-contact .mono { color: var(--teal-400); display: block; margin-bottom: 6px; }
+  .final-contact strong { color: #fff; font-weight: 600; font-size: 15px; }
+
+  /* ============ FOOTER ============ */
+  footer.site {
+    background: #081C1C;
+    color: rgba(255,255,255,0.65);
+    padding: 96px 0 32px;
+    font-size: 14px;
+  }
+  .foot-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr 1fr;
+    gap: 60px;
+    margin-bottom: 64px;
+  }
+  .foot-brand .logo-mark-mini {
+    background: var(--teal-500);
+    color: var(--teal-900);
+  }
+  .foot-brand .brand-text {
+    line-height: 1.1;
+  }
+  .foot-brand .brand-text .b1 {
+    font-size: 20px; color: #fff; font-weight: 700; letter-spacing: -0.015em;
+  }
+  .foot-brand .brand-text .b2 {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 10.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: var(--teal-400);
+    margin-top: 4px;
+  }
+  .foot-brand p {
+    margin-top: 28px;
+    color: rgba(255,255,255,0.55);
+    line-height: 1.6;
+    max-width: 320px;
+  }
+  .foot-col h4 {
+    color: #fff;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    font-weight: 500;
+    margin-bottom: 24px;
+  }
+  .foot-col ul { list-style: none; display: grid; gap: 12px; }
+  .foot-col a { color: rgba(255,255,255,0.65); transition: color .15s ease; }
+  .foot-col a:hover { color: #fff; }
+  .foot-col .addr { color: rgba(255,255,255,0.65); line-height: 1.6; }
+  .foot-bottom {
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding-top: 28px;
+    display: flex; justify-content: space-between; align-items: center;
+    flex-wrap: wrap; gap: 20px;
+    font-size: 13px; color: rgba(255,255,255,0.45);
+  }
+  .socials { display: flex; gap: 8px; }
+  .socials a {
+    width: 36px; height: 36px;
+    border-radius: 50%;
+    border: 1px solid rgba(255,255,255,0.15);
+    display: grid; place-items: center;
+    transition: background .15s ease, border-color .15s ease;
+  }
+  .socials a:hover { background: rgba(255,255,255,0.08); border-color: rgba(255,255,255,0.3); }
+  .socials svg { width: 14px; height: 14px; fill: rgba(255,255,255,0.7); }
+
+  /* ============ RESPONSIVE ============ */
+  @media (max-width: 1100px) {
+    .primary-nav { display: none; }
+    .mobile-toggle { display: flex; }
+    .diff-band { padding: 88px 0; }
+    .diff-grid { grid-template-columns: repeat(2, 1fr); row-gap: 48px; }
+    .diff-item { padding: 0 28px; }
+    .diff-item:nth-child(odd) { padding-left: 0; }
+    .diff-item:nth-child(even) { padding-right: 0; border-right: none; }
+    .lab-grid, .team-grid, .cost-grid, .trust-bottom { grid-template-columns: 1fr; gap: 48px; }
+    .lab-copy { padding: 56px 36px; }
+    .sec-head { flex-direction: column; align-items: flex-start; gap: 20px; }
+    .foot-grid { grid-template-columns: 1fr 1fr; }
+    .treat-row { grid-template-columns: 50px 1fr 60px; }
+    .treat-row .body { display: none; }
+  }
+  @media (max-width: 640px) {
+    .topbar { display: none; }
+    .nav { padding: 14px 20px; }
+    .container, .container-wide { padding: 0 20px; }
+    section.block { padding: 88px 0; }
+    .diff-grid { grid-template-columns: 1fr; row-gap: 40px; }
+    .diff-item { border-right: none; padding: 0 0 40px 0; border-bottom: 1px solid var(--ink-200); }
+    .diff-item:last-child { border-bottom: none; padding-bottom: 0; }
+    .ct-row { grid-template-columns: 1fr; }
+    .ct-cell { border-top: 1px solid var(--ink-100); }
+    .ct-head { display: none; }
+    .ct-cell.revive-col::before { content: "Revive — "; font-weight: 700; }
+    .ct-cell.trad-col::before { content: "Traditional — "; }
+    .foot-grid { grid-template-columns: 1fr; gap: 40px; margin-bottom: 40px; }
+    .team-chips { grid-template-columns: 1fr; }
+    .trust-summary { grid-template-columns: 1fr; text-align: center; }
+    .trust-summary .big { justify-content: center; }
+    .hero-meta-inner { gap: 18px; }
+    .hero-meta-inner .divider { display: none; }
+    .lab-copy p.lede, .final p { font-size: 16px; }
+    .logo img { height: 46px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- TOP UTILITY BAR -->
+<div class="topbar">
+  <div class="topbar-inner">
+    <div>
+      <span>Direct booking — no dentist referral required</span>
+    </div>
+    <div>
+      <a href="#">Patient Portal</a>
+      <span class="pipe">|</span>
+      <a href="#">For Referring Doctors</a>
+      <span class="pipe">|</span>
+      <a href="#">Directions</a>
+    </div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header class="site">
+  <div class="nav">
+    <a class="logo" href="#" aria-label="Revive Smiles — Implant Solutions">
+      <img src="assets/revive-logo.png" alt="Revive Smiles — Implant Solutions">
+    </a>
+
+    <nav class="primary-nav">
+      <div class="nav-item">
+        <a href="#" class="nav-link">Implants <span class="caret"></span></a>
+        <div class="dropdown">
+          <a href="#">Full-Arch Rehabilitation <small>All-on-4, All-on-6, fixed bridges</small></a>
+          <a href="#">Single &amp; Multiple Implants <small>Replace one or several teeth</small></a>
+          <a href="#">Implant-Supported Dentures <small>Stable, removable solutions</small></a>
+          <a href="#">Same-Day Implants <small>Teeth in a single visit</small></a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <a href="#" class="nav-link">Complex Surgery <span class="caret"></span></a>
+        <div class="dropdown">
+          <a href="#">Zygomatic Implants <small>For severe bone loss</small></a>
+          <a href="#">Bone &amp; Sinus Grafting <small>Rebuilding the foundation</small></a>
+          <a href="#">Full-Mouth Reconstruction <small>Complete rehabilitation</small></a>
+          <a href="#">Failed Implant Revision <small>Second-opinion specialists</small></a>
+        </div>
+      </div>
+      <a href="#" class="nav-link">In-House Lab</a>
+      <a href="#" class="nav-link">Our Team</a>
+      <div class="nav-item">
+        <a href="#" class="nav-link">Patient Resources <span class="caret"></span></a>
+        <div class="dropdown">
+          <a href="#">The Revive Quiz <small>Find the right treatment</small></a>
+          <a href="#">Cost &amp; Financing</a>
+          <a href="#">Sedation Options</a>
+          <a href="#">What to Expect</a>
+          <a href="#">FAQ</a>
+        </div>
+      </div>
+      <a href="#" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="tel:4373670305" class="phone-pill">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0 1 22 16.92z"/></svg>
+        (437) 367-0305
+      </a>
+      <a href="#consult" class="btn btn-primary">
+        Book a Consultation
+        <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+      </a>
+      <button class="mobile-toggle" aria-label="Open menu"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-copy">
+    <div class="hero-eyebrow">
+      <span class="dot"></span>
+      <span>NORTH YORK · SERVING TORONTO &amp; THE GTA</span>
+    </div>
+    <h1>
+      Full-arch &amp;<br>
+      <span class="accent">complex implant</span><br>
+      rehabilitation.
+    </h1>
+    <p class="hero-sub">
+      Revive Smiles is a surgical implant center built for the cases other offices won't take on — full-mouth reconstruction, zygomatic implants, and advanced bone-deficient rehabilitation, delivered in-house under sedation or general anesthesia.
+    </p>
+    <div class="hero-ctas">
+      <a href="#consult" class="btn btn-primary">
+        Book a Consultation
+        <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </div>
+
+</section>
+
+<!-- DIFFERENTIATORS -->
+<section class="diff-band">
+  <div class="diff-grid">
+    <div class="diff-item">
+      <div class="diff-num">01 / Expertise</div>
+      <div class="diff-title">Full-arch &amp; complex cases</div>
+      <p class="diff-body">Full-mouth rehabilitation and revision cases other offices send us — or that patients bring to us directly after being told no elsewhere.</p>
+      <div class="diff-proof">
+        <div class="pv"><span class="star">★</span>4.9 / 5<small>480+ verified patient reviews</small></div>
+      </div>
+    </div>
+    <div class="diff-item">
+      <div class="diff-num">02 / Specialist</div>
+      <div class="diff-title">Zygomatic implant capability</div>
+      <p class="diff-body">A surgical option for severe upper-jaw bone loss when standard implants and grafts aren't enough.</p>
+      <div class="diff-proof">
+        <div class="pv">No referral required<small>Patients book directly with our surgical team</small></div>
+      </div>
+    </div>
+    <div class="diff-item">
+      <div class="diff-num">03 / In-House</div>
+      <div class="diff-title">On-site lab &amp; designers</div>
+      <p class="diff-body">Our prosthetic team works in the same building as our surgeons — faster timelines, tighter fit, no outsourcing.</p>
+      <div class="diff-proof">
+        <div class="pv">Start to finish, one visit<small>Surgery and provisional teeth, same day</small></div>
+      </div>
+    </div>
+    <div class="diff-item">
+      <div class="diff-num">04 / Comfort</div>
+      <div class="diff-title">Sedation &amp; GA included</div>
+      <p class="diff-body">IV sedation and general anesthesia administered in-house, at no additional cost to the patient.</p>
+      <div class="diff-proof">
+        <div class="pv">In-house anesthesia team<small>No separate facility or outside anesthesiologist fee</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TREATMENTS (list-style) -->
+<section class="block treatments">
+  <div class="container-wide">
+    <div class="sec-head">
+      <div class="left">
+        <span class="mono">02 / Treatments</span>
+        <h2 class="display-2">A focused practice. <span class="accent">Surgical depth</span> across every implant case.</h2>
+      </div>
+      <div class="right">
+        We don't do cleanings or cosmetic veneers. Every appointment at Revive is built around implant surgery and full-arch restoration — which is why patients come to us directly for the cases other offices can't take on.
+      </div>
+    </div>
+
+    <div class="treat-list">
+      <a href="#" class="treat-row">
+        <div class="num">— 01</div>
+        <div class="name">Full-Arch Implant Rehabilitation</div>
+        <div class="body">Fixed, non-removable teeth on 4–6 implants per arch. Designed and milled in our lab, delivered the same day where possible.</div>
+        <div class="go">View
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </div>
+      </a>
+      <a href="#" class="treat-row">
+        <div class="num">— 02</div>
+        <div class="name">Single &amp; Multiple Tooth Implants</div>
+        <div class="body">Permanent replacement for one or several missing teeth, planned digitally and placed with guided surgery.</div>
+        <div class="go">View
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </div>
+      </a>
+      <a href="#" class="treat-row">
+        <div class="num">— 03</div>
+        <div class="name">Advanced &amp; Complex Implant Surgery</div>
+        <div class="body">Zygomatic implants, bone grafting, sinus lifts, and revision of failed prior implant work — the surgical edge cases.</div>
+        <div class="go">View
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </div>
+      </a>
+      <a href="#" class="treat-row">
+        <div class="num">— 04</div>
+        <div class="name">Sedation &amp; Anesthesia</div>
+        <div class="body">IV sedation and general anesthesia delivered in our surgical suite by our in-house anesthesia team — included with treatment.</div>
+        <div class="go">View
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- LAB -->
+<section class="lab light-on-dark">
+  <div class="lab-grid">
+    <div class="lab-media">
+      <div class="photo" role="img" aria-label="In-house dental lab technician working on a prosthesis"></div>
+    </div>
+    <div class="lab-copy">
+      <span class="mono">03 / In-House Lab</span>
+      <h2 class="display-2">The lab is <span class="accent">down the hall</span>, not across the country.</h2>
+      <p class="lede">
+        Our prosthetic technicians and digital designers work in the same building as our surgeons. The final restoration is shaped by the people who see the surgery — and corrected the same day if needed.
+      </p>
+
+      <div class="lab-list">
+        <div class="lab-row">
+          <div class="num">→ 48 HRS</div>
+          <div>
+            <div class="t">Faster turnaround</div>
+            <div class="d">Provisional prosthetics in hours, finals in days, not weeks of back-and-forth shipping.</div>
+          </div>
+        </div>
+        <div class="lab-row">
+          <div class="num">→ END/END</div>
+          <div>
+            <div class="t">Full control of the final result</div>
+            <div class="d">Digital design, milling and finishing all happen under our roof and our supervision.</div>
+          </div>
+        </div>
+        <div class="lab-row">
+          <div class="num">→ 1 ROOM</div>
+          <div>
+            <div class="t">Surgeon &amp; designer in the same room</div>
+            <div class="d">When the bite, shade or contour needs adjustment, no one is waiting on a courier.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST -->
+<section class="block trust">
+  <div class="container-wide">
+    <div class="sec-head">
+      <div class="left">
+        <span class="mono">04 / Outcomes</span>
+        <h2 class="display-2">Built on patient outcomes, <span class="accent">not promises</span>.</h2>
+      </div>
+      <div class="right">
+        A small selection of patient feedback and surgical outcomes. Full-arch and complex cases — each one planned, sedated and restored in-house.
+      </div>
+    </div>
+
+    <div class="trust-bottom">
+      <div class="review-grid">
+        <div class="review">
+          <div class="stars">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+          </div>
+          <p>"They were the third opinion I sought and the only practice willing to plan my case end-to-end. The fact that everything happens in one building made an enormous difference."</p>
+          <div class="who"><strong>Carlos R.</strong><span>Full-arch upper · 2025</span></div>
+        </div>
+        <div class="review">
+          <div class="stars">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+          </div>
+          <p>"After being told I needed two years of grafting elsewhere, Dr. Metwally treated my case with zygomatic implants. I left with fixed teeth on the same day."</p>
+          <div class="who"><strong>Maria L.</strong><span>Zygomatic case · 2024</span></div>
+        </div>
+        <div class="review">
+          <div class="stars">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+          </div>
+          <p>"The sedation team and surgical team felt like a hospital, not a dentist. Calm, organized, and very clearly used to complex work."</p>
+          <div class="who"><strong>Daniel H.</strong><span>Full-mouth reconstruction</span></div>
+        </div>
+      </div>
+
+      <div class="ba-wrap">
+        <div class="ba-header">
+          <div class="t">Case 048 — Upper full-arch rehabilitation
+            <small>Failing dentition · fixed prosthesis on 6 implants · same-day delivery</small>
+          </div>
+          <div class="s">Drag to compare</div>
+        </div>
+        <div class="ba" id="ba">
+          <div class="layer after" aria-label="After treatment"></div>
+          <div class="layer before" id="baBefore" aria-label="Before treatment"></div>
+          <div class="ba-tag b">Before</div>
+          <div class="ba-tag a">After</div>
+          <div class="ba-handle" id="baHandle"><div class="knob"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="block team">
+  <div class="container-wide">
+    <div class="sec-head">
+      <div class="left">
+        <span class="mono">05 / Surgical Team</span>
+        <h2 class="display-2">Surgeon-led care, <span class="accent">start to finish</span>.</h2>
+      </div>
+      <div class="right">
+        Your treatment plan, surgery, sedation, and prosthetic design are owned by the same team. You meet your surgeon at the consultation, and you see them through every stage that follows.
+      </div>
+    </div>
+
+    <div class="team-grid">
+      <div class="lead-card">
+        <div class="photo" role="img" aria-label="Portrait of Dr. Moemen Metwally"></div>
+        <div class="meta">
+          <div class="role">Lead Surgeon · Clinic Director</div>
+          <div class="name">Dr. Moemen<br>Metwally</div>
+        </div>
+      </div>
+
+      <div class="team-side">
+        <h3>Dr. Metwally leads the surgical program at Revive Smiles, focusing exclusively on advanced implant rehabilitation, zygomatic surgery, and full-arch reconstruction for patients turned away elsewhere.</h3>
+
+        <div class="team-chips">
+          <div class="chip">
+            <div class="av">MM</div>
+            <div class="nm">Dr. Moemen Metwally</div>
+            <div class="rl">Lead Implant Surgeon</div>
+            <div class="cred">[ Credentials ]</div>
+          </div>
+          <div class="chip">
+            <div class="av">AS</div>
+            <div class="nm">Associate Surgeon</div>
+            <div class="rl">Implant &amp; Reconstructive Surgery</div>
+            <div class="cred">[ Credentials ]</div>
+          </div>
+          <div class="chip">
+            <div class="av">AN</div>
+            <div class="nm">Anesthesiologist</div>
+            <div class="rl">IV Sedation &amp; GA, In-House</div>
+            <div class="cred">[ Credentials ]</div>
+          </div>
+          <div class="chip">
+            <div class="av">LT</div>
+            <div class="nm">Lead Lab Technician</div>
+            <div class="rl">In-House Prosthetic Design</div>
+            <div class="cred">[ Credentials ]</div>
+          </div>
+        </div>
+
+        <div style="margin-top:36px;">
+          <a href="#" class="btn btn-ghost">
+            Meet the full team
+            <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARISON -->
+<section class="block compare">
+  <div class="container-wide">
+    <div class="sec-head">
+      <div class="left">
+        <span class="mono">06 / Comparison</span>
+        <h2 class="display-2">Why patients travel to Revive for <span class="accent">full-arch work</span>.</h2>
+      </div>
+      <div class="right">
+        Most implant cases involve multiple offices, multiple surgeons, and a lab in another city. Here is how a typical treatment pathway compares to our integrated, in-house model.
+      </div>
+    </div>
+
+    <div class="compare-table">
+      <div class="ct-row ct-head">
+        <div class="ct-cell"><div></div></div>
+        <div class="ct-cell revive">
+          <div>
+            <small>Specialist</small>
+            <h3>Revive Smiles</h3>
+          </div>
+        </div>
+        <div class="ct-cell trad">
+          <div>
+            <small>Conventional</small>
+            <h3>Traditional Implant Path</h3>
+          </div>
+        </div>
+      </div>
+
+      <div class="ct-row">
+        <div class="ct-cell">Time to fixed teeth</div>
+        <div class="ct-cell revive-col"><span class="ic">✓</span>Same-day to a few weeks</div>
+        <div class="ct-cell trad-col"><span class="ic">!</span>6 – 12 months across multiple visits</div>
+      </div>
+      <div class="ct-row">
+        <div class="ct-cell">Prosthetic lab</div>
+        <div class="ct-cell revive-col"><span class="ic">✓</span>In-house, on-site designers</div>
+        <div class="ct-cell trad-col"><span class="ic">!</span>Outsourced to third-party labs</div>
+      </div>
+      <div class="ct-row">
+        <div class="ct-cell">IV sedation &amp; general anesthesia</div>
+        <div class="ct-cell revive-col"><span class="ic">✓</span>Included, administered in-house</div>
+        <div class="ct-cell trad-col"><span class="ic">!</span>Add-on fee or sent to a separate facility</div>
+      </div>
+      <div class="ct-row">
+        <div class="ct-cell">Surgeon involvement</div>
+        <div class="ct-cell revive-col"><span class="ic">✓</span>Surgeon-led from plan to delivery</div>
+        <div class="ct-cell trad-col"><span class="ic">!</span>Care split across GP, specialist &amp; lab</div>
+      </div>
+      <div class="ct-row">
+        <div class="ct-cell">Complex &amp; zygomatic cases</div>
+        <div class="ct-cell revive-col"><span class="ic">✓</span>Core area of practice</div>
+        <div class="ct-cell trad-col"><span class="ic">!</span>Typically sent elsewhere</div>
+      </div>
+      <div class="ct-row">
+        <div class="ct-cell">Bone-deficient rehabilitation</div>
+        <div class="ct-cell revive-col"><span class="ic">✓</span>Zygomatic &amp; advanced grafting available</div>
+        <div class="ct-cell trad-col"><span class="ic">!</span>Often deemed "not a candidate"</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COST -->
+<section class="block cost">
+  <div class="container-wide">
+    <div class="sec-head">
+      <div class="left">
+        <span class="mono">07 / Investment</span>
+        <h2 class="display-2">Clear pricing. <span class="accent">Financing</span> that fits real life.</h2>
+      </div>
+      <div class="right">
+        Full-arch implant work is a major decision and a meaningful investment. We publish ranges openly, structure financing through trusted partners, and never bill separately for sedation or in-house lab work.
+      </div>
+    </div>
+
+    <div class="cost-grid">
+      <div class="left">
+        <h3 class="display-3">Published ranges. <br>No surprise fees.</h3>
+        <p class="lede">
+          Every quote includes sedation, surgical placement, and the prosthetic from our in-house lab. Pre-qualification takes about a minute and won't affect your credit.
+        </p>
+        <div class="cost-actions">
+          <a href="#" class="btn btn-primary">
+            View Cost &amp; Financing
+            <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#" class="btn btn-ghost">Pre-qualify in 60 seconds</a>
+        </div>
+      </div>
+      <div class="cost-table">
+        <div class="row"><div class="l">Single implant<small>Placement &amp; crown</small></div><div class="r">from $4,800</div></div>
+        <div class="row"><div class="l">Full-arch fixed<small>Per arch, incl. lab &amp; sedation</small></div><div class="r">from $24,900</div></div>
+        <div class="row"><div class="l">Zygomatic full-arch<small>Severe bone-deficient cases</small></div><div class="r">case-by-case</div></div>
+        <div class="row"><div class="l">Monthly financing<small>0% intro plans available</small></div><div class="r">flexible</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final" id="consult">
+  <div class="final-inner">
+    <span class="mono" style="color:var(--teal-400);display:inline-block;margin-bottom:24px;">08 / Book a Consultation</span>
+    <h2>
+      Bring us the case<br>
+      <span class="accent">everyone else</span> said no to.
+    </h2>
+    <p>
+      Most of our consultations come from patients who have been told they can't have implants. We see those cases every week. Book a private consultation with our surgical team — we'll review your imaging and give you a real plan.
+    </p>
+    <div class="hero-ctas">
+      <a href="#" class="btn btn-accent">
+        Book a Consultation
+        <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+      </a>
+      <a href="tel:4373670305" class="btn btn-light">Call (437) 367-0305</a>
+    </div>
+    <div class="final-contact">
+      <div>
+        <span class="mono">Address</span>
+        <strong>2804 Victoria Park Ave #14<br>North York, ON M2J 4A8</strong>
+      </div>
+      <div>
+        <span class="mono">Hours</span>
+        <strong>Mon – Fri · 8:00 AM – 6:00 PM</strong>
+      </div>
+      <div>
+        <span class="mono">Phone</span>
+        <strong>(437) 367-0305</strong>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site">
+  <div class="container-wide">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="logo" href="#" style="display:inline-flex; align-items:center;">
+          <div class="logo-mark-mini">R</div>
+          <div class="brand-text">
+            <div class="b1">Revive Smiles</div>
+            <div class="b2">Implant Solutions</div>
+          </div>
+        </a>
+        <p>A specialist implant surgical center in North York, Ontario. Full-arch and complex implant rehabilitation for adult patients across Toronto &amp; the GTA.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Practice</h4>
+        <ul>
+          <li><a href="#">Implants</a></li>
+          <li><a href="#">Complex Surgery</a></li>
+          <li><a href="#">In-House Lab</a></li>
+          <li><a href="#">Our Team</a></li>
+          <li><a href="#">For Referring Doctors</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Patient</h4>
+        <ul>
+          <li><a href="#">The Revive Quiz</a></li>
+          <li><a href="#">Cost &amp; Financing</a></li>
+          <li><a href="#">Sedation Options</a></li>
+          <li><a href="#">What to Expect</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Visit</h4>
+        <div class="addr">
+          2804 Victoria Park Ave #14<br>
+          North York, ON M2J 4A8<br><br>
+          <a href="tel:4373670305">(437) 367-0305</a><br>
+          <a href="mailto:hello@revivesmiles.ca">hello@revivesmiles.ca</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div>© 2026 Revive Smiles — Implant Solutions. All rights reserved.</div>
+      <div class="socials">
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41-.56-.22-.96-.48-1.38-.9-.42-.42-.68-.82-.9-1.38-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16zm0 1.94c-3.15 0-3.5.01-4.74.07-1.07.05-1.65.23-2.04.38-.51.2-.88.44-1.27.83-.39.39-.63.76-.83 1.27-.15.39-.33.97-.38 2.04C2.68 8.5 2.67 8.85 2.67 12s.01 3.5.07 4.74c.05 1.07.23 1.65.38 2.04.2.51.44.88.83 1.27.39.39.76.63 1.27.83.39.15.97.33 2.04.38 1.24.06 1.59.07 4.74.07s3.5-.01 4.74-.07c1.07-.05 1.65-.23 2.04-.38.51-.2.88-.44 1.27-.83.39-.39.63-.76.83-1.27.15-.39.33-.97.38-2.04.06-1.24.07-1.59.07-4.74s-.01-3.5-.07-4.74c-.05-1.07-.23-1.65-.38-2.04-.2-.51-.44-.88-.83-1.27-.39-.39-.76-.63-1.27-.83-.39-.15-.97-.33-2.04-.38C15.5 4.11 15.15 4.1 12 4.1zm0 3.3a4.6 4.6 0 110 9.2 4.6 4.6 0 010-9.2zm0 1.94a2.66 2.66 0 100 5.32 2.66 2.66 0 000-5.32zm5.85-2.11a1.08 1.08 0 11-2.16 0 1.08 1.08 0 012.16 0z"/></svg></a>
+        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06C2 17.08 5.66 21.24 10.44 22v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.49-3.91 3.78-3.91 1.09 0 2.24.2 2.24.2v2.47h-1.26c-1.24 0-1.63.78-1.63 1.57v1.88h2.78l-.45 2.91h-2.33V22C18.34 21.24 22 17.08 22 12.06z"/></svg></a>
+        <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h14zM8.34 18.34V10H5.67v8.34h2.67zm-1.33-9.5a1.55 1.55 0 100-3.1 1.55 1.55 0 000 3.1zM19 18.34V13.6c0-2.41-1.3-3.53-3.04-3.53-1.4 0-2.03.77-2.38 1.31V10h-2.67c.04.75 0 8.34 0 8.34h2.67v-4.66c0-.24.02-.48.09-.65.19-.48.63-.98 1.36-.98.96 0 1.34.73 1.34 1.8v4.49H19z"/></svg></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  (function() {
+    const ba = document.getElementById('ba');
+    const handle = document.getElementById('baHandle');
+    const before = document.getElementById('baBefore');
+    if (!ba) return;
+    let dragging = false;
+    function setPos(pct) {
+      pct = Math.max(0, Math.min(100, pct));
+      handle.style.left = pct + '%';
+      before.style.clipPath = `inset(0 ${100 - pct}% 0 0)`;
+    }
+    function onMove(e) {
+      if (!dragging) return;
+      const rect = ba.getBoundingClientRect();
+      const x = (e.touches ? e.touches[0].clientX : e.clientX) - rect.left;
+      setPos((x / rect.width) * 100);
+    }
+    ba.addEventListener('mousedown', (e) => { dragging = true; onMove(e); });
+    ba.addEventListener('touchstart', (e) => { dragging = true; onMove(e); }, { passive: true });
+    window.addEventListener('mousemove', onMove);
+    window.addEventListener('touchmove', onMove, { passive: true });
+    window.addEventListener('mouseup', () => dragging = false);
+    window.addEventListener('touchend', () => dragging = false);
+    setPos(50);
+  })();
+</script>
+
+</body>
+</html>
